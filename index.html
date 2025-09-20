@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUTE Framework Analysis - Anganwadi System Design & User Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Controls -->
+        <div class="nav-controls">
+            <button id="prevBtn" class="nav-btn nav-btn--prev" aria-label="Previous slide" type="button">‹</button>
+            <button id="nextBtn" class="nav-btn nav-btn--next" aria-label="Next slide" type="button">›</button>
+        </div>
+
+        <!-- Slide Indicators -->
+        <div class="slide-indicators">
+            <span class="indicator active" data-slide="0" role="button" tabindex="0" aria-label="Go to slide 1"></span>
+            <span class="indicator" data-slide="1" role="button" tabindex="0" aria-label="Go to slide 2"></span>
+            <span class="indicator" data-slide="2" role="button" tabindex="0" aria-label="Go to slide 3"></span>
+            <span class="indicator" data-slide="3" role="button" tabindex="0" aria-label="Go to slide 4"></span>
+            <span class="indicator" data-slide="4" role="button" tabindex="0" aria-label="Go to slide 5"></span>
+            <span class="indicator" data-slide="5" role="button" tabindex="0" aria-label="Go to slide 6"></span>
+            <span class="indicator" data-slide="6" role="button" tabindex="0" aria-label="Go to slide 7"></span>
+            <span class="indicator" data-slide="7" role="button" tabindex="0" aria-label="Go to slide 8"></span>
+            <span class="indicator" data-slide="8" role="button" tabindex="0" aria-label="Go to slide 9"></span>
+            <span class="indicator" data-slide="9" role="button" tabindex="0" aria-label="Go to slide 10"></span>
+            <span class="indicator" data-slide="10" role="button" tabindex="0" aria-label="Go to slide 11"></span>
+            <span class="indicator" data-slide="11" role="button" tabindex="0" aria-label="Go to slide 12"></span>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-container">
+            <!-- Slide 1: Title -->
+            <div class="slide active" id="slide-0">
+                <div class="slide-content slide-content--center">
+                    <h1 class="title-main">SUTE Framework Analysis</h1>
+                    <h2 class="title-subtitle">Anganwadi System Design & User Experience</h2>
+                    <div class="title-decoration">
+                        <div class="framework-letters">
+                            <span class="letter letter--s">S</span>
+                            <span class="letter letter--u">U</span>
+                            <span class="letter letter--t">T</span>
+                            <span class="letter letter--e">E</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Understanding SUTE Framework -->
+            <div class="slide" id="slide-1">
+                <div class="slide-content">
+                    <h1 class="slide-title">Understanding SUTE Framework</h1>
+                    <div class="framework-definition">
+                        <div class="case-study-callout">
+                            <span class="callout-badge">Case Study</span>
+                            <span class="callout-text">Applied to Anganwadi Systems</span>
+                        </div>
+                        <div class="framework-components">
+                            <div class="component component--s">
+                                <div class="component-letter">S</div>
+                                <h3 class="component-title">System</h3>
+                                <p class="component-description">Complete Product or Service Touch-points</p>
+                            </div>
+                            <div class="component component--u">
+                                <div class="component-letter">U</div>
+                                <h3 class="component-title">User</h3>
+                                <p class="component-description">Primary (Intended), Secondary (Un-intended), Tertiary (Un-owned)</p>
+                            </div>
+                            <div class="component component--t">
+                                <div class="component-letter">T</div>
+                                <h3 class="component-title">Task</h3>
+                                <p class="component-description">All tasks performed by Users using the System</p>
+                            </div>
+                            <div class="component component--e">
+                                <div class="component-letter">E</div>
+                                <h3 class="component-title">Environment</h3>
+                                <p class="component-description">Physical & virtual environment for task performance</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: System - Anganwadi Service Touch-points -->
+            <div class="slide" id="slide-2">
+                <div class="slide-content">
+                    <h1 class="slide-title">System (S) - Anganwadi Service Touch-points</h1>
+                    <div class="system-touchpoints">
+                        <div class="touchpoint-grid">
+                            <div class="touchpoint-item">
+                                <div class="touchpoint-icon">🍽️</div>
+                                <h4>Nutrition Services</h4>
+                                <p>Food delivery and cooking programs</p>
+                            </div>
+                            <div class="touchpoint-item">
+                                <div class="touchpoint-icon">🏥</div>
+                                <h4>Healthcare Services</h4>
+                                <p>Immunization and health check-ups</p>
+                            </div>
+                            <div class="touchpoint-item">
+                                <div class="touchpoint-icon">📚</div>
+                                <h4>Preschool Education</h4>
+                                <p>Early childhood learning programs</p>
+                            </div>
+                            <div class="touchpoint-item">
+                                <div class="touchpoint-icon">🏛️</div>
+                                <h4>Government Interfaces</h4>
+                                <p>MHRD, MHFW, MEI coordination</p>
+                            </div>
+                            <div class="touchpoint-item">
+                                <div class="touchpoint-icon">🤝</div>
+                                <h4>CSR Partnerships</h4>
+                                <p>Corporate social responsibility programs</p>
+                            </div>
+                            <div class="touchpoint-item">
+                                <div class="touchpoint-icon">📋</div>
+                                <h4>Documentation Systems</h4>
+                                <p>Record keeping and reporting</p>
+                            </div>
+                        </div>
+                        <div class="system-connection">
+                            <p class="connection-text">All touch-points work together as an interconnected service ecosystem</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: User Categories - Primary -->
+            <div class="slide" id="slide-3">
+                <div class="slide-content">
+                    <h1 class="slide-title">User (U) - Primary Users (Intended)</h1>
+                    <div class="user-personas">
+                        <div class="persona-grid">
+                            <div class="persona-card persona-card--children">
+                                <div class="persona-icon">👶</div>
+                                <h3>Children (0-6 years)</h3>
+                                <p class="persona-description">Main beneficiaries receiving nutrition, healthcare, and education services</p>
+                                <div class="persona-details">
+                                    <span class="detail-item">Growth monitoring</span>
+                                    <span class="detail-item">Learning activities</span>
+                                    <span class="detail-item">Health screenings</span>
+                                </div>
+                            </div>
+                            <div class="persona-card persona-card--pregnant">
+                                <div class="persona-icon">🤰</div>
+                                <h3>Pregnant Women</h3>
+                                <p class="persona-description">Receiving prenatal care and nutrition support during pregnancy</p>
+                                <div class="persona-details">
+                                    <span class="detail-item">Prenatal check-ups</span>
+                                    <span class="detail-item">Nutrition counseling</span>
+                                    <span class="detail-item">Health education</span>
+                                </div>
+                            </div>
+                            <div class="persona-card persona-card--lactating">
+                                <div class="persona-icon">👩‍🍼</div>
+                                <h3>Lactating Mothers</h3>
+                                <p class="persona-description">Getting postnatal care and nutrition guidance for themselves and infants</p>
+                                <div class="persona-details">
+                                    <span class="detail-item">Postnatal care</span>
+                                    <span class="detail-item">Breastfeeding support</span>
+                                    <span class="detail-item">Infant nutrition</span>
+                                </div>
+                            </div>
+                            <div class="persona-card persona-card--parents">
+                                <div class="persona-icon">👨‍👩‍👧‍👦</div>
+                                <h3>Parents/Caregivers</h3>
+                                <p class="persona-description">Engaging in child development activities and family health programs</p>
+                                <div class="persona-details">
+                                    <span class="detail-item">Parenting guidance</span>
+                                    <span class="detail-item">Health education</span>
+                                    <span class="detail-item">Community participation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: User Categories - Secondary & Tertiary -->
+            <div class="slide" id="slide-4">
+                <div class="slide-content">
+                    <h1 class="slide-title">User (U) - Secondary & Tertiary Users</h1>
+                    <div class="user-categories">
+                        <div class="user-category">
+                            <h3 class="category-title category-title--secondary">Secondary Users (Un-intended but benefit)</h3>
+                            <div class="user-list">
+                                <div class="user-item user-item--secondary">
+                                    <span class="user-icon">🏘️</span>
+                                    <span class="user-text">Community members</span>
+                                </div>
+                                <div class="user-item user-item--secondary">
+                                    <span class="user-icon">👵</span>
+                                    <span class="user-text">Extended family members</span>
+                                </div>
+                                <div class="user-item user-item--secondary">
+                                    <span class="user-icon">🛒</span>
+                                    <span class="user-text">Local vendors/suppliers</span>
+                                </div>
+                                <div class="user-item user-item--secondary">
+                                    <span class="user-icon">👨‍👩‍👧</span>
+                                    <span class="user-text">Other village children and families</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="user-category">
+                            <h3 class="category-title category-title--tertiary">Tertiary Users (Un-owned but affected)</h3>
+                            <div class="user-list">
+                                <div class="user-item user-item--tertiary">
+                                    <span class="user-icon">🏛️</span>
+                                    <span class="user-text">Government officials & policy makers</span>
+                                </div>
+                                <div class="user-item user-item--tertiary">
+                                    <span class="user-icon">🔬</span>
+                                    <span class="user-text">Researchers & evaluators</span>
+                                </div>
+                                <div class="user-item user-item--tertiary">
+                                    <span class="user-icon">🤝</span>
+                                    <span class="user-text">NGO partners</span>
+                                </div>
+                                <div class="user-item user-item--tertiary">
+                                    <span class="user-icon">🏢</span>
+                                    <span class="user-text">Corporate CSR teams</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: System Operators -->
+            <div class="slide" id="slide-5">
+                <div class="slide-content">
+                    <h1 class="slide-title">System Operators & Service Providers</h1>
+                    <div class="operators-grid">
+                        <div class="operator-section">
+                            <h3 class="section-title">Frontline Workers</h3>
+                            <div class="operator-items">
+                                <div class="operator-card operator-card--frontline">
+                                    <div class="operator-icon">👩‍⚕️</div>
+                                    <h4>Anganwadi Workers</h4>
+                                    <p>Primary service delivery personnel</p>
+                                </div>
+                                <div class="operator-card operator-card--frontline">
+                                    <div class="operator-icon">👩‍🍳</div>
+                                    <h4>Anganwadi Helpers</h4>
+                                    <p>Support staff for daily operations</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="operator-section">
+                            <h3 class="section-title">Supervision & Management</h3>
+                            <div class="operator-items">
+                                <div class="operator-card operator-card--management">
+                                    <div class="operator-icon">👩‍💼</div>
+                                    <h4>Supervisors</h4>
+                                    <p>Field supervision and guidance</p>
+                                </div>
+                                <div class="operator-card operator-card--management">
+                                    <div class="operator-icon">🏛️</div>
+                                    <h4>CDPO/DMO Officials</h4>
+                                    <p>Administrative oversight and coordination</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="operator-section">
+                            <h3 class="section-title">Strategic Partners</h3>
+                            <div class="operator-items">
+                                <div class="operator-card operator-card--strategic">
+                                    <div class="operator-icon">🏢</div>
+                                    <h4>Corporate CSR Teams</h4>
+                                    <p>Resource mobilization and innovation</p>
+                                </div>
+                                <div class="operator-card operator-card--strategic">
+                                    <div class="operator-icon">👔</div>
+                                    <h4>Government Advisors</h4>
+                                    <p>Policy guidance and strategic direction</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Tasks - Core Functions -->
+            <div class="slide" id="slide-6">
+                <div class="slide-content">
+                    <h1 class="slide-title">Task (T) - Primary Tasks in the System</h1>
+                    <div class="tasks-overview">
+                        <div class="task-category">
+                            <h3 class="task-category-title task-category-title--workers">For Anganwadi Workers</h3>
+                            <div class="task-grid">
+                                <div class="task-item task-item--nutrition">
+                                    <div class="task-icon">🍽️</div>
+                                    <h4>Nutrition Delivery & Cooking</h4>
+                                    <p>Preparing and serving nutritious meals to beneficiaries</p>
+                                </div>
+                                <div class="task-item task-item--health">
+                                    <div class="task-icon">💉</div>
+                                    <h4>Health Check-ups & Immunization</h4>
+                                    <p>Conducting health screenings and vaccination programs</p>
+                                </div>
+                                <div class="task-item task-item--education">
+                                    <div class="task-icon">📖</div>
+                                    <h4>Preschool Teaching</h4>
+                                    <p>Conducting learning activities and skill development</p>
+                                </div>
+                                <div class="task-item task-item--documentation">
+                                    <div class="task-icon">📋</div>
+                                    <h4>Record Keeping & Documentation</h4>
+                                    <p>Maintaining beneficiary records and progress tracking</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="task-category">
+                            <h3 class="task-category-title task-category-title--beneficiaries">For Beneficiaries</h3>
+                            <div class="task-grid">
+                                <div class="task-item task-item--access">
+                                    <div class="task-icon">🚪</div>
+                                    <h4>Accessing Services</h4>
+                                    <p>Regular participation in Anganwadi programs</p>
+                                </div>
+                                <div class="task-item task-item--participation">
+                                    <div class="task-icon">🙋</div>
+                                    <h4>Participating in Programs</h4>
+                                    <p>Active engagement in health and education activities</p>
+                                </div>
+                                <div class="task-item task-item--feedback">
+                                    <div class="task-icon">💬</div>
+                                    <h4>Providing Feedback</h4>
+                                    <p>Sharing experiences and suggestions for improvement</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Tasks - Administrative Functions -->
+            <div class="slide" id="slide-7">
+                <div class="slide-content">
+                    <h1 class="slide-title">Task (T) - Administrative & Support Tasks</h1>
+                    <div class="admin-tasks">
+                        <div class="admin-task-grid">
+                            <div class="admin-task-item">
+                                <div class="admin-task-icon">📋</div>
+                                <h4>Program Planning & Policy Making</h4>
+                                <p>Strategic planning and policy development at various levels</p>
+                            </div>
+                            <div class="admin-task-item">
+                                <div class="admin-task-icon">💰</div>
+                                <h4>Funding Allocation & Management</h4>
+                                <p>Budget planning, resource allocation, and financial oversight</p>
+                            </div>
+                            <div class="admin-task-item">
+                                <div class="admin-task-icon">📊</div>
+                                <h4>Monitoring & Evaluation</h4>
+                                <p>Performance tracking, impact assessment, and quality assurance</p>
+                            </div>
+                            <div class="admin-task-item">
+                                <div class="admin-task-icon">🎓</div>
+                                <h4>Training & Capacity Building</h4>
+                                <p>Staff development, skill enhancement, and knowledge transfer</p>
+                            </div>
+                            <div class="admin-task-item">
+                                <div class="admin-task-icon">👥</div>
+                                <h4>Community Mobilization</h4>
+                                <p>Stakeholder engagement and community participation initiatives</p>
+                            </div>
+                            <div class="admin-task-item">
+                                <div class="admin-task-icon">🏗️</div>
+                                <h4>Infrastructure Maintenance</h4>
+                                <p>Facility upkeep, equipment management, and safety compliance</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Environment - Physical -->
+            <div class="slide" id="slide-8">
+                <div class="slide-content">
+                    <h1 class="slide-title">Environment (E) - Physical Environment</h1>
+                    <div class="physical-environment">
+                        <div class="environment-grid">
+                            <div class="environment-item environment-item--building">
+                                <div class="environment-icon">🏢</div>
+                                <h4>Anganwadi Center Buildings</h4>
+                                <p>Physical infrastructure and facility design</p>
+                                <div class="environment-status status-indicator--challenges">Needs Improvement</div>
+                            </div>
+                            <div class="environment-item environment-item--kitchen">
+                                <div class="environment-icon">🍳</div>
+                                <h4>Kitchen & Cooking Facilities</h4>
+                                <p>Food preparation areas and equipment</p>
+                                <div class="environment-status status-indicator--mixed">Variable Quality</div>
+                            </div>
+                            <div class="environment-item environment-item--learning">
+                                <div class="environment-icon">🎨</div>
+                                <h4>Play Areas & Learning Spaces</h4>
+                                <p>Child-friendly environments for education and recreation</p>
+                                <div class="environment-status status-indicator--challenges">Limited Resources</div>
+                            </div>
+                            <div class="environment-item environment-item--community">
+                                <div class="environment-icon">🏘️</div>
+                                <h4>Village/Community Setting</h4>
+                                <p>Broader community context and accessibility</p>
+                                <div class="environment-status status-indicator--mixed">Context Dependent</div>
+                            </div>
+                            <div class="environment-item environment-item--utilities">
+                                <div class="environment-icon">💡</div>
+                                <h4>Infrastructure (Electricity, Water)</h4>
+                                <p>Essential utilities and sanitation facilities</p>
+                                <div class="environment-status status-indicator--challenges">Major Challenges</div>
+                            </div>
+                            <div class="environment-item environment-item--hygiene">
+                                <div class="environment-icon">🧼</div>
+                                <h4>Hygiene & Sanitation</h4>
+                                <p>Cleanliness standards and health protocols</p>
+                                <div class="environment-status status-indicator--challenges">Improvement Needed</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Environment - Virtual/Systemic -->
+            <div class="slide" id="slide-9">
+                <div class="slide-content">
+                    <h1 class="slide-title">Environment (E) - Virtual & Systemic Environment</h1>
+                    <div class="systemic-environment">
+                        <div class="systemic-grid">
+                            <div class="systemic-item systemic-item--policy">
+                                <div class="systemic-icon">📜</div>
+                                <h4>Government Policy Framework</h4>
+                                <p>Legislative and regulatory environment</p>
+                                <div class="systemic-details">
+                                    <span class="detail">ICDS guidelines</span>
+                                    <span class="detail">National standards</span>
+                                </div>
+                            </div>
+                            <div class="systemic-item systemic-item--funding">
+                                <div class="systemic-icon">💰</div>
+                                <h4>Funding Mechanisms</h4>
+                                <p>Budget allocation and financial processes</p>
+                                <div class="systemic-details">
+                                    <span class="detail">Central funding</span>
+                                    <span class="detail">State contributions</span>
+                                </div>
+                            </div>
+                            <div class="systemic-item systemic-item--hierarchy">
+                                <div class="systemic-icon">🏛️</div>
+                                <h4>Administrative Structures</h4>
+                                <p>Hierarchical organization and reporting</p>
+                                <div class="systemic-details">
+                                    <span class="detail">Multi-level governance</span>
+                                    <span class="detail">Coordination challenges</span>
+                                </div>
+                            </div>
+                            <div class="systemic-item systemic-item--culture">
+                                <div class="systemic-icon">🤝</div>
+                                <h4>Community Culture & Acceptance</h4>
+                                <p>Social norms and community engagement</p>
+                                <div class="systemic-details">
+                                    <span class="detail">Cultural barriers</span>
+                                    <span class="detail">Social acceptance</span>
+                                </div>
+                            </div>
+                            <div class="systemic-item systemic-item--technology">
+                                <div class="systemic-icon">💻</div>
+                                <h4>Technology Systems</h4>
+                                <p>Digital tools and information systems</p>
+                                <div class="systemic-details">
+                                    <span class="detail">Limited adoption</span>
+                                    <span class="detail">Digital divide</span>
+                                </div>
+                            </div>
+                            <div class="systemic-item systemic-item--regulatory">
+                                <div class="systemic-icon">⚖️</div>
+                                <h4>Regulatory Environment</h4>
+                                <p>Compliance requirements and oversight</p>
+                                <div class="systemic-details">
+                                    <span class="detail">Multiple regulations</span>
+                                    <span class="detail">Compliance burden</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: SUTE Integration & Challenges -->
+            <div class="slide" id="slide-10">
+                <div class="slide-content">
+                    <h1 class="slide-title">SUTE Integration Analysis</h1>
+                    <div class="integration-analysis">
+                        <div class="sute-integration-diagram">
+                            <div class="integration-center">
+                                <div class="integration-hub">SUTE Integration</div>
+                            </div>
+                            <div class="integration-components">
+                                <div class="integration-component integration-component--system">
+                                    <h4>System Challenges</h4>
+                                    <ul>
+                                        <li>Service delivery gaps</li>
+                                        <li>Poor coordination between touchpoints</li>
+                                        <li>Limited integration</li>
+                                    </ul>
+                                </div>
+                                <div class="integration-component integration-component--user">
+                                    <h4>User Challenges</h4>
+                                    <ul>
+                                        <li>Unmet needs of secondary users</li>
+                                        <li>Limited engagement mechanisms</li>
+                                        <li>Exclusion of tertiary user insights</li>
+                                    </ul>
+                                </div>
+                                <div class="integration-component integration-component--task">
+                                    <h4>Task Challenges</h4>
+                                    <ul>
+                                        <li>High cognitive burden on workers</li>
+                                        <li>Complex administrative processes</li>
+                                        <li>Inadequate task support</li>
+                                    </ul>
+                                </div>
+                                <div class="integration-component integration-component--environment">
+                                    <h4>Environment Challenges</h4>
+                                    <ul>
+                                        <li>Poor physical infrastructure</li>
+                                        <li>Restrictive policy environment</li>
+                                        <li>Limited technology adoption</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Recommendations & Way Forward -->
+            <div class="slide" id="slide-11">
+                <div class="slide-content">
+                    <h1 class="slide-title">Recommendations Based on SUTE Analysis</h1>
+                    <div class="recommendations">
+                        <div class="recommendation-grid">
+                            <div class="recommendation-section recommendation-section--system">
+                                <h3 class="recommendation-title">System Improvements</h3>
+                                <div class="recommendation-items">
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">🔗</span>
+                                        <span class="recommendation-text">Integrate service delivery touchpoints</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">🤝</span>
+                                        <span class="recommendation-text">Improve coordination mechanisms</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">🔄</span>
+                                        <span class="recommendation-text">Develop user feedback loops</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="recommendation-section recommendation-section--user">
+                                <h3 class="recommendation-title">User Engagement</h3>
+                                <div class="recommendation-items">
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">👥</span>
+                                        <span class="recommendation-text">Expand engagement to secondary users</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">🎯</span>
+                                        <span class="recommendation-text">Create inclusive participation models</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">💡</span>
+                                        <span class="recommendation-text">Involve tertiary users in design</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="recommendation-section recommendation-section--task">
+                                <h3 class="recommendation-title">Task Optimization</h3>
+                                <div class="recommendation-items">
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">⚡</span>
+                                        <span class="recommendation-text">Simplify workflows and processes</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">🛠️</span>
+                                        <span class="recommendation-text">Provide better task support tools</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">📉</span>
+                                        <span class="recommendation-text">Reduce administrative burden</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="recommendation-section recommendation-section--environment">
+                                <h3 class="recommendation-title">Environment Enhancement</h3>
+                                <div class="recommendation-items">
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">🏗️</span>
+                                        <span class="recommendation-text">Improve physical infrastructure</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">📜</span>
+                                        <span class="recommendation-text">Create enabling policy environment</span>
+                                    </div>
+                                    <div class="recommendation-item">
+                                        <span class="recommendation-icon">💻</span>
+                                        <span class="recommendation-text">Adopt appropriate technology solutions</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="implementation-roadmap">
+                            <h3 class="roadmap-title">Implementation Roadmap</h3>
+                            <div class="roadmap-phases">
+                                <div class="phase-item">
+                                    <div class="phase-number">1</div>
+                                    <div class="phase-content">
+                                        <h4>Assessment & Planning</h4>
+                                        <p>Comprehensive SUTE analysis and strategic planning</p>
+                                    </div>
+                                </div>
+                                <div class="phase-item">
+                                    <div class="phase-number">2</div>
+                                    <div class="phase-content">
+                                        <h4>Pilot Implementation</h4>
+                                        <p>Test solutions in select regions</p>
+                                    </div>
+                                </div>
+                                <div class="phase-item">
+                                    <div class="phase-number">3</div>
+                                    <div class="phase-content">
+                                        <h4>Scale & Optimize</h4>
+                                        <p>Expand successful interventions</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
